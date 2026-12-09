@@ -1,0 +1,38 @@
+{
+  "sample_rate": 44100,
+  "channels": 1,
+  "bits_per_sample": 16,
+  "provenance": "Original procedural synthesis; no external recordings or samples.",
+  "sounds": {
+    "Step": {
+      "duration_seconds": 1.6,
+      "seed": 821,
+      "looping": false,
+      "sha256": "55f864192040cb2b18ff621e3de197fcc58b5ce763f5b8be51b857f6bd6ee95d"
+    },
+    "Servo": {
+      "duration_seconds": 1.0,
+      "seed": 822,
+      "looping": true,
+      "sha256": "5401a00acdd780389f54ab2791c9aabac9338ffa114a1e1fa7a7ff6f1483e70f"
+    },
+    "Shot": {
+      "duration_seconds": 0.24,
+      "seed": 823,
+      "looping": false,
+      "sha256": "0770adf499b791845a37687bfbd57fd75162aa79a5c1fe104586ca3d8487d940"
+    },
+    "Impact": {
+      "duration_seconds": 0.34,
+      "seed": 824,
+      "looping": false,
+      "sha256": "4cdff5dfdda2f45294f1382278c495b1cf2132246fdab6d2c18ef3fe0978ab35"
+    },
+    "Explosion": {
+      "duration_seconds": 1.4,
+      "seed": 825,
+      "looping": false,
+      "sha256": "a877624e8a68b77d3b2f446a5cf4cbdbaea4e3bbbad4ff122944a5e3e7b41779"
+    }
+  }
+}

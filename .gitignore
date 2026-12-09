@@ -1,0 +1,17 @@
+# Unreal build/cache output
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Epic/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Starter Content: re-addable from Epic, kept out of the repo
+/Content/StarterContent/
+
+# Editor/IDE
+/.vscode/
+*.code-workspace
+__pycache__/
+*.pyc

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "ChernoAlpha",
+    "package_metadata": [],
+    "credit_status": "not present in supplied asset metadata; research listing is not verified provenance",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing",
+      "authored approximate rigid rig"
+    ]
+  },
+  {
+    "id": "CoyoteTango",
+    "package_metadata": [
+      {
+        "author": "normalcroc83 (https://sketchfab.com/normalcroc83)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/coyote-tango-538b6d4b330c43ac99e751f620496a8b",
+        "title": "Coyote Tango"
+      }
+    ],
+    "credit_status": "embedded metadata",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  },
+  {
+    "id": "CrimsonTyphoon",
+    "package_metadata": [],
+    "credit_status": "not present in supplied asset metadata; research listing is not verified provenance",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  },
+  {
+    "id": "GipsyDanger",
+    "package_metadata": [
+      {
+        "author": "photon (that one larry) (https://sketchfab.com/Professor_E12)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/gipsy-danger-b0640cdfa71d47ef8177ea712779d871",
+        "title": "Gipsy danger"
+      }
+    ],
+    "credit_status": "embedded metadata",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  },
+  {
+    "id": "HorizonBrave",
+    "package_metadata": [
+      {
+        "author": "saltmecha (https://sketchfab.com/saltmecha)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/horizon-brave-bc6c723d0e0c4d809c6c890a5baad68f",
+        "title": "horizon brave"
+      }
+    ],
+    "credit_status": "embedded metadata",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  },
+  {
+    "id": "RomeoBlue",
+    "package_metadata": [],
+    "credit_status": "not present in supplied asset metadata; research listing is not verified provenance",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  },
+  {
+    "id": "StrikerEureka",
+    "package_metadata": [],
+    "credit_status": "not present in supplied asset metadata; research listing is not verified provenance",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing",
+      "authored approximate rigid rig"
+    ]
+  },
+  {
+    "id": "TacitRonin",
+    "package_metadata": [
+      {
+        "author": "saltmecha (https://sketchfab.com/saltmecha)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/tacit-ronin-18d4bc6445ab49019368d2ff721b4345",
+        "title": "tacit ronin"
+      }
+    ],
+    "credit_status": "embedded metadata",
+    "changes": [
+      "unit/axis normalization",
+      "canonical bone names",
+      "material reconstruction",
+      "procedural runtime posing"
+    ]
+  }
+]

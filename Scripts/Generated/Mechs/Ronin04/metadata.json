@@ -1,0 +1,221 @@
+{
+ "id": "Ronin04",
+ "glb": "ronin-04.glb",
+ "scale": 33.74999698328395,
+ "height_cm": 540.0,
+ "min_z_cm": 0.0,
+ "forward_check_cm": 110.38,
+ "bones": [
+  "root",
+  "pelvis",
+  "spine",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "sword_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "skirt_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "skirt_r"
+ ],
+ "bone_parents": {
+  "root": null,
+  "pelvis": "root",
+  "spine": "pelvis",
+  "head": "spine",
+  "clavicle_l": "spine",
+  "upperarm_l": "clavicle_l",
+  "lowerarm_l": "upperarm_l",
+  "hand_l": "lowerarm_l",
+  "clavicle_r": "spine",
+  "upperarm_r": "clavicle_r",
+  "lowerarm_r": "upperarm_r",
+  "hand_r": "lowerarm_r",
+  "sword_r": "hand_r",
+  "thigh_l": "pelvis",
+  "calf_l": "thigh_l",
+  "foot_l": "calf_l",
+  "skirt_l": "pelvis",
+  "thigh_r": "pelvis",
+  "calf_r": "thigh_r",
+  "foot_r": "calf_r",
+  "skirt_r": "pelvis"
+ },
+ "verts": 45810,
+ "faces": 31533,
+ "materials": [
+  "RONIN crimson lacquer, aged gold and steel",
+  "RONIN graphite actuators",
+  "RONIN aged gold trim",
+  "RONIN wrist reactor emission"
+ ],
+ "material_specs": [
+  {
+   "name": "RONIN crimson lacquer, aged gold and steel",
+   "ue_name": "RONIN_crimson_lacquer__aged_gold_and_steel",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {
+    "base_color": "Ronin_BaseColor.png",
+    "normal": "Ronin_Normal.png",
+    "orm": "Ronin_ORM.png"
+   }
+  },
+  {
+   "name": "RONIN graphite actuators",
+   "ue_name": "RONIN_graphite_actuators",
+   "color": [
+    0.02199999988079071,
+    0.041999999433755875,
+    0.04500000178813934
+   ],
+   "metallic": 0.699999988079071,
+   "roughness": 0.3499999940395355,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "RONIN aged gold trim",
+   "ue_name": "RONIN_aged_gold_trim",
+   "color": [
+    0.5,
+    0.3199999928474426,
+    0.10000000149011612
+   ],
+   "metallic": 0.800000011920929,
+   "roughness": 0.25999999046325684,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "RONIN wrist reactor emission",
+   "ue_name": "RONIN_wrist_reactor_emission",
+   "color": [
+    0.03999999910593033,
+    0.25,
+    0.4000000059604645
+   ],
+   "metallic": 0.10000000149011612,
+   "roughness": 0.30000001192092896,
+   "emissive_color": [
+    0.11999999731779099,
+    0.6499999761581421,
+    1.0
+   ],
+   "emissive_strength": 3.0,
+   "textures": {}
+  }
+ ],
+ "roles": {
+  "Melee_A": {
+   "source": "Ronin04:SwordCombo[0]@24.40+16f (impact src f30)",
+   "frames": 17,
+   "fps": 24,
+   "duration": 0.6666666666666666,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 1.56,
+   "pose_check_error_deg": 0.7923,
+   "target_peak_reach_cm": 226.4,
+   "target_peak_reach_ratio": 0.375,
+   "impact": 0.2333333333333333
+  },
+  "Melee_B": {
+   "source": "Ronin04:SwordCombo[1]@40.00+20f (impact src f47)",
+   "frames": 21,
+   "fps": 24,
+   "duration": 0.8333333333333334,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 0.15,
+   "pose_check_error_deg": 0.0885,
+   "target_peak_reach_cm": 281.6,
+   "target_peak_reach_ratio": 0.35,
+   "impact": 0.2916666666666667
+  },
+  "HitChest": {
+   "source": "Ronin04:HitChest",
+   "frames": 36,
+   "fps": 24,
+   "duration": 1.4583333333333333,
+   "min_foot_z_cm": 0.04,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 139.3,
+   "target_peak_reach_ratio": 0.257
+  },
+  "HitHead": {
+   "source": "Ronin04:HitHead",
+   "frames": 39,
+   "fps": 24,
+   "duration": 1.5833333333333333,
+   "min_foot_z_cm": 0.03,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 104.6,
+   "target_peak_reach_ratio": 0.237
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "frames": 87,
+   "fps": 24,
+   "duration": 3.5833333333333335,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 43.21,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 164.2,
+   "target_peak_reach_ratio": 0.209
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "frames": 39,
+   "fps": 24,
+   "duration": 1.5833333333333333,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 1.18,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 168.5,
+   "target_peak_reach_ratio": 0.553
+  },
+  "Run": {
+   "source": "Ronin04:Run loop from f22",
+   "frames": 26,
+   "fps": 24,
+   "duration": 1.0416666666666667,
+   "min_foot_z_cm": 0.05,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 221.6,
+   "target_peak_reach_ratio": 0.6
+  }
+ }
+}

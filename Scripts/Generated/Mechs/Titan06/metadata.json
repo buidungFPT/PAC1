@@ -1,0 +1,218 @@
+{
+ "id": "Titan06",
+ "glb": "titan-06.glb",
+ "scale": 28.421046413801893,
+ "height_cm": 540.0,
+ "min_z_cm": 0.0,
+ "forward_check_cm": 76.98,
+ "bones": [
+  "root",
+  "pelvis",
+  "spine",
+  "head",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r"
+ ],
+ "bone_parents": {
+  "root": null,
+  "pelvis": "root",
+  "spine": "pelvis",
+  "head": "spine",
+  "upperarm_l": "spine",
+  "lowerarm_l": "upperarm_l",
+  "hand_l": "lowerarm_l",
+  "upperarm_r": "spine",
+  "lowerarm_r": "upperarm_r",
+  "hand_r": "lowerarm_r",
+  "thigh_l": "pelvis",
+  "calf_l": "thigh_l",
+  "foot_l": "calf_l",
+  "thigh_r": "pelvis",
+  "calf_r": "thigh_r",
+  "foot_r": "calf_r"
+ },
+ "verts": 39066,
+ "faces": 27579,
+ "materials": [
+  "TITAN royal blue lacquer, crimson chest and gold",
+  "TITAN graphite actuators",
+  "TITAN aged gold trim",
+  "TITAN reactor emission",
+  "TITAN chest lens emission"
+ ],
+ "material_specs": [
+  {
+   "name": "TITAN royal blue lacquer, crimson chest and gold",
+   "ue_name": "TITAN_royal_blue_lacquer__crimson_chest_and_gold",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {
+    "base_color": "Titan_BaseColor.png",
+    "normal": "Titan_Normal.png",
+    "orm": "Titan_ORM.png"
+   }
+  },
+  {
+   "name": "TITAN graphite actuators",
+   "ue_name": "TITAN_graphite_actuators",
+   "color": [
+    0.019999999552965164,
+    0.029999999329447746,
+    0.03999999910593033
+   ],
+   "metallic": 0.7799999713897705,
+   "roughness": 0.3400000035762787,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "TITAN aged gold trim",
+   "ue_name": "TITAN_aged_gold_trim",
+   "color": [
+    0.045,
+    0.048,
+    0.055
+   ],
+   "metallic": 0.9,
+   "roughness": 0.45,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "TITAN reactor emission",
+   "ue_name": "TITAN_reactor_emission",
+   "color": [
+    0.3499999940395355,
+    0.2800000011920929,
+    0.019999999552965164
+   ],
+   "metallic": 0.10000000149011612,
+   "roughness": 0.30000001192092896,
+   "emissive_color": [
+    1.0,
+    0.22,
+    0.01
+   ],
+   "emissive_strength": 5.0,
+   "textures": {}
+  },
+  {
+   "name": "TITAN chest lens emission",
+   "ue_name": "TITAN_chest_lens_emission",
+   "color": [
+    0.3499999940395355,
+    0.2800000011920929,
+    0.019999999552965164
+   ],
+   "metallic": 0.10000000149011612,
+   "roughness": 0.30000001192092896,
+   "emissive_color": [
+    1.0,
+    0.22,
+    0.01
+   ],
+   "emissive_strength": 6.0,
+   "textures": {}
+  }
+ ],
+ "roles": {
+  "Melee_A": {
+   "source": "Titan06:RocketPunch[0]@23.50+30f (impact src f34)",
+   "frames": 31,
+   "fps": 24,
+   "duration": 1.25,
+   "min_foot_z_cm": 0.09,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.6944,
+   "target_peak_reach_cm": 420.6,
+   "target_peak_reach_ratio": 0.367,
+   "impact": 0.4375
+  },
+  "HitChest": {
+   "source": "Atlas09:HitChest",
+   "frames": 38,
+   "fps": 24,
+   "duration": 1.5416666666666667,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 1.79,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 262.2,
+   "target_peak_reach_ratio": 0.27
+  },
+  "HitHead": {
+   "source": "Atlas09:HitHead",
+   "frames": 41,
+   "fps": 24,
+   "duration": 1.6666666666666667,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 1.89,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 251.8,
+   "target_peak_reach_ratio": 0.225
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "frames": 87,
+   "fps": 24,
+   "duration": 3.5833333333333335,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 35.8,
+   "pose_check_error_deg": 0.0969,
+   "target_peak_reach_cm": 339.3,
+   "target_peak_reach_ratio": 0.174
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "frames": 39,
+   "fps": 24,
+   "duration": 1.5833333333333333,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 7.26,
+   "pose_check_error_deg": 0.0885,
+   "target_peak_reach_cm": 289.6,
+   "target_peak_reach_ratio": 0.053
+  },
+  "Run": {
+   "source": "Titan06:Run loop from f27",
+   "frames": 29,
+   "fps": 24,
+   "duration": 1.1666666666666667,
+   "min_foot_z_cm": 0.05,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 375.7,
+   "target_peak_reach_ratio": 0.036
+  }
+ }
+}

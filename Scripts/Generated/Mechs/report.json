@@ -1,0 +1,1390 @@
+{
+ "Atlas09": {
+  "id": "Atlas09",
+  "glb": "atlas-09.glb",
+  "scale": 29.999993385491297,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 134.07,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "clavicle_l": "spine",
+   "upperarm_l": "clavicle_l",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "clavicle_r": "spine",
+   "upperarm_r": "clavicle_r",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r"
+  },
+  "verts": 42148,
+  "faces": 26519,
+  "materials": [
+   "Armor_Reactor_Emission",
+   "Joint housings \u2014 blackened steel",
+   "Actuator collars \u2014 worn bronze",
+   "Cannon reactor emission"
+  ],
+  "material_specs": [
+   {
+    "name": "Armor_Reactor_Emission",
+    "ue_name": "Armor_Reactor_Emission",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 4.5,
+    "textures": {
+     "base_color": "Atlas_BaseColor.png",
+     "normal": "Atlas_Normal.png",
+     "emissive": "Atlas_Emission.png",
+     "orm": "Atlas_ORM.png"
+    }
+   },
+   {
+    "name": "Joint housings \u2014 blackened steel",
+    "ue_name": "Joint_housings___blackened_steel",
+    "color": [
+     0.02500000037252903,
+     0.03500000014901161,
+     0.03999999910593033
+    ],
+    "metallic": 0.8500000238418579,
+    "roughness": 0.41999998688697815,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "Actuator collars \u2014 worn bronze",
+    "ue_name": "Actuator_collars___worn_bronze",
+    "color": [
+     0.18000000715255737,
+     0.14000000059604645,
+     0.06499999761581421
+    ],
+    "metallic": 0.800000011920929,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "Cannon reactor emission",
+    "ue_name": "Cannon_reactor_emission",
+    "color": [
+     0.02500000037252903,
+     0.30000001192092896,
+     0.36000001430511475
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     0.11999999731779099,
+     0.800000011920929,
+     1.0
+    ],
+    "emissive_strength": 4.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Atlas09:PunchCombo[0]@0.05+17f (impact src f6)",
+    "frames": 18,
+    "fps": 24,
+    "duration": 0.7083333333333334,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.3449,
+    "target_peak_reach_cm": 415.7,
+    "target_peak_reach_ratio": 0.353,
+    "impact": 0.24791666666666665
+   },
+   "Melee_B": {
+    "source": "Atlas09:PunchCombo[1]@28.20+28f (impact src f38)",
+    "frames": 29,
+    "fps": 24,
+    "duration": 1.1666666666666667,
+    "min_foot_z_cm": -0.03,
+    "ground_lift_cm": 0.08,
+    "pose_check_error_deg": 0.638,
+    "target_peak_reach_cm": 431.7,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.40833333333333327
+   },
+   "Melee_C": {
+    "source": "Atlas09:PunchCombo[2]@67.10+14f (impact src f72)",
+    "frames": 15,
+    "fps": 24,
+    "duration": 0.5833333333333334,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.4797,
+    "target_peak_reach_cm": 490.6,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.20416666666666664
+   },
+   "HitChest": {
+    "source": "Atlas09:HitChest",
+    "frames": 38,
+    "fps": 24,
+    "duration": 1.5416666666666667,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0685,
+    "target_peak_reach_cm": 218.4,
+    "target_peak_reach_ratio": 0.243
+   },
+   "HitHead": {
+    "source": "Atlas09:HitHead",
+    "frames": 41,
+    "fps": 24,
+    "duration": 1.6666666666666667,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0685,
+    "target_peak_reach_cm": 173.3,
+    "target_peak_reach_ratio": 0.225
+   },
+   "Death": {
+    "source": "Atlas09:Collapse",
+    "frames": 87,
+    "fps": 24,
+    "duration": 3.5833333333333335,
+    "min_foot_z_cm": -0.03,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 246.2,
+    "target_peak_reach_ratio": 0.058
+   },
+   "Walk": {
+    "source": "Atlas09:Walk loop from f0",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": 0.07,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0685,
+    "target_peak_reach_cm": 249.1,
+    "target_peak_reach_ratio": 0.053
+   },
+   "Run": {
+    "source": "Atlas09:Run loop from f26",
+    "frames": 28,
+    "fps": 24,
+    "duration": 1.125,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.07,
+    "pose_check_error_deg": 0.056,
+    "target_peak_reach_cm": 353.9,
+    "target_peak_reach_ratio": 0.037
+   }
+  }
+ },
+ "Aether02": {
+  "id": "Aether02",
+  "glb": "aether-02.glb",
+  "scale": 38.55781365399113,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 122.44,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "clavicle_l": "spine",
+   "upperarm_l": "clavicle_l",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "clavicle_r": "spine",
+   "upperarm_r": "clavicle_r",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r"
+  },
+  "verts": 33655,
+  "faces": 24310,
+  "materials": [
+   "AETHER white steel \u2014 reactor emission",
+   "AETHER opaque smoked glass \u2014 reactor emission",
+   "AETHER graphite actuators",
+   "AETHER brushed white steel",
+   "AETHER wrist reactor emission"
+  ],
+  "material_specs": [
+   {
+    "name": "AETHER white steel \u2014 reactor emission",
+    "ue_name": "AETHER_white_steel___reactor_emission",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 2.200000047683716,
+    "textures": {
+     "base_color": "Aether_BaseColor.png",
+     "normal": "Aether_Normal.png",
+     "emissive": "Aether_Emission.png",
+     "orm": "Aether_ORM.png"
+    }
+   },
+   {
+    "name": "AETHER opaque smoked glass \u2014 reactor emission",
+    "ue_name": "AETHER_opaque_smoked_glass___reactor_emission",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.3199999928474426,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 2.200000047683716,
+    "textures": {
+     "base_color": "Aether_BaseColor.png",
+     "normal": "Aether_Normal.png",
+     "emissive": "Aether_Emission.png"
+    }
+   },
+   {
+    "name": "AETHER graphite actuators",
+    "ue_name": "AETHER_graphite_actuators",
+    "color": [
+     0.02199999988079071,
+     0.03200000151991844,
+     0.04500000178813934
+    ],
+    "metallic": 0.699999988079071,
+    "roughness": 0.3499999940395355,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "AETHER brushed white steel",
+    "ue_name": "AETHER_brushed_white_steel",
+    "color": [
+     0.699999988079071,
+     0.7699999809265137,
+     0.8299999833106995
+    ],
+    "metallic": 0.800000011920929,
+    "roughness": 0.25999999046325684,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "AETHER wrist reactor emission",
+    "ue_name": "AETHER_wrist_reactor_emission",
+    "color": [
+     0.029999999329447746,
+     0.25,
+     0.4000000059604645
+    ],
+    "metallic": 0.10000000149011612,
+    "roughness": 0.30000001192092896,
+    "emissive_color": [
+     0.11999999731779099,
+     0.6499999761581421,
+     1.0
+    ],
+    "emissive_strength": 3.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Aether02:PunchCombo[0]@0.10+14f (impact src f5)",
+    "frames": 15,
+    "fps": 24,
+    "duration": 0.5833333333333334,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.4781,
+    "target_peak_reach_cm": 280.3,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.20416666666666664
+   },
+   "Melee_B": {
+    "source": "Aether02:PunchCombo[1]@27.10+14f (impact src f32)",
+    "frames": 15,
+    "fps": 24,
+    "duration": 0.5833333333333334,
+    "min_foot_z_cm": 0.01,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.4829,
+    "target_peak_reach_cm": 292.8,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.20416666666666664
+   },
+   "Melee_C": {
+    "source": "Aether02:PunchCombo[2]@55.10+14f (impact src f60)",
+    "frames": 15,
+    "fps": 24,
+    "duration": 0.5833333333333334,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.4781,
+    "target_peak_reach_cm": 350.0,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.20416666666666664
+   },
+   "HitChest": {
+    "source": "Aether02:HitChest",
+    "frames": 36,
+    "fps": 24,
+    "duration": 1.4583333333333333,
+    "min_foot_z_cm": 0.05,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 145.3,
+    "target_peak_reach_ratio": 0.229
+   },
+   "HitHead": {
+    "source": "Aether02:HitHead",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": 0.04,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 108.5,
+    "target_peak_reach_ratio": 0.237
+   },
+   "Death": {
+    "source": "Aether02:Collapse",
+    "frames": 73,
+    "fps": 24,
+    "duration": 3.0,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 157.6,
+    "target_peak_reach_ratio": 0.222
+   },
+   "Walk": {
+    "source": "Aether02:Walk loop from f0",
+    "frames": 33,
+    "fps": 24,
+    "duration": 1.3333333333333333,
+    "min_foot_z_cm": 0.08,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 169.1,
+    "target_peak_reach_ratio": 0.062
+   },
+   "Run": {
+    "source": "Aether02:Run loop from f20",
+    "frames": 23,
+    "fps": 24,
+    "duration": 0.9166666666666666,
+    "min_foot_z_cm": 0.29,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 227.2,
+    "target_peak_reach_ratio": 0.091
+   }
+  }
+ },
+ "Seraph03": {
+  "id": "Seraph03",
+  "glb": "seraph-03.glb",
+  "scale": 27.000002904286788,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 102.52,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "wing_root_l",
+   "wing_outer_l",
+   "feather_01_l",
+   "feather_02_l",
+   "feather_03_l",
+   "feather_04_l",
+   "feather_05_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "wing_root_r",
+   "wing_outer_r",
+   "feather_01_r",
+   "feather_02_r",
+   "feather_03_r",
+   "feather_04_r",
+   "feather_05_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "clavicle_l": "spine",
+   "upperarm_l": "clavicle_l",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "wing_root_l": "spine",
+   "wing_outer_l": "wing_root_l",
+   "feather_01_l": "wing_outer_l",
+   "feather_02_l": "wing_outer_l",
+   "feather_03_l": "wing_outer_l",
+   "feather_04_l": "wing_outer_l",
+   "feather_05_l": "wing_outer_l",
+   "clavicle_r": "spine",
+   "upperarm_r": "clavicle_r",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "wing_root_r": "spine",
+   "wing_outer_r": "wing_root_r",
+   "feather_01_r": "wing_outer_r",
+   "feather_02_r": "wing_outer_r",
+   "feather_03_r": "wing_outer_r",
+   "feather_04_r": "wing_outer_r",
+   "feather_05_r": "wing_outer_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r"
+  },
+  "verts": 43574,
+  "faces": 30858,
+  "materials": [
+   "SERAPH titanium and silver \u2014 amber emission",
+   "SERAPH graphite actuators"
+  ],
+  "material_specs": [
+   {
+    "name": "SERAPH titanium and silver \u2014 amber emission",
+    "ue_name": "SERAPH_titanium_and_silver___amber_emission",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 2.200000047683716,
+    "textures": {
+     "base_color": "Seraph_BaseColor.png",
+     "normal": "Seraph_Normal.png",
+     "emissive": "Seraph_Emission.png",
+     "orm": "Seraph_ORM.png"
+    }
+   },
+   {
+    "name": "SERAPH graphite actuators",
+    "ue_name": "SERAPH_graphite_actuators",
+    "color": [
+     0.02199999988079071,
+     0.03200000151991844,
+     0.04500000178813934
+    ],
+    "metallic": 0.699999988079071,
+    "roughness": 0.3499999940395355,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Atlas09:PunchCombo[0]@0.05+17f (impact src f6)",
+    "frames": 18,
+    "fps": 24,
+    "duration": 0.7083333333333334,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 5.59,
+    "pose_check_error_deg": 0.3449,
+    "target_peak_reach_cm": 233.7,
+    "target_peak_reach_ratio": 0.353,
+    "impact": 0.24791666666666665
+   },
+   "Melee_B": {
+    "source": "Atlas09:PunchCombo[1]@28.20+28f (impact src f38)",
+    "frames": 29,
+    "fps": 24,
+    "duration": 1.1666666666666667,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 6.38,
+    "pose_check_error_deg": 0.6392,
+    "target_peak_reach_cm": 244.5,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.40833333333333327
+   },
+   "Melee_C": {
+    "source": "Atlas09:PunchCombo[2]@67.10+14f (impact src f72)",
+    "frames": 15,
+    "fps": 24,
+    "duration": 0.5833333333333334,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 13.24,
+    "pose_check_error_deg": 0.4846,
+    "target_peak_reach_cm": 288.5,
+    "target_peak_reach_ratio": 0.357,
+    "impact": 0.20416666666666664
+   },
+   "HitChest": {
+    "source": "Seraph03:HitChest",
+    "frames": 36,
+    "fps": 24,
+    "duration": 1.4583333333333333,
+    "min_foot_z_cm": 0.01,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 120.3,
+    "target_peak_reach_ratio": 0.229
+   },
+   "HitHead": {
+    "source": "Seraph03:HitHead",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": 0.02,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 111.6,
+    "target_peak_reach_ratio": 0.132
+   },
+   "Death": {
+    "source": "Atlas09:Collapse",
+    "frames": 87,
+    "fps": 24,
+    "duration": 3.5833333333333335,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 43.75,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 145.9,
+    "target_peak_reach_ratio": 0.198
+   },
+   "Walk": {
+    "source": "Atlas09:Walk loop from f0",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 4.76,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 154.2,
+    "target_peak_reach_ratio": 0.053
+   },
+   "Run": {
+    "source": "Seraph03:Run loop from f26",
+    "frames": 28,
+    "fps": 24,
+    "duration": 1.125,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 216.7,
+    "target_peak_reach_ratio": 0.0
+   }
+  }
+ },
+ "Ronin04": {
+  "id": "Ronin04",
+  "glb": "ronin-04.glb",
+  "scale": 33.74999698328395,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 110.38,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "sword_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "skirt_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "skirt_r"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "clavicle_l": "spine",
+   "upperarm_l": "clavicle_l",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "clavicle_r": "spine",
+   "upperarm_r": "clavicle_r",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "sword_r": "hand_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "skirt_l": "pelvis",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r",
+   "skirt_r": "pelvis"
+  },
+  "verts": 45810,
+  "faces": 31533,
+  "materials": [
+   "RONIN crimson lacquer, aged gold and steel",
+   "RONIN graphite actuators",
+   "RONIN aged gold trim",
+   "RONIN wrist reactor emission"
+  ],
+  "material_specs": [
+   {
+    "name": "RONIN crimson lacquer, aged gold and steel",
+    "ue_name": "RONIN_crimson_lacquer__aged_gold_and_steel",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {
+     "base_color": "Ronin_BaseColor.png",
+     "normal": "Ronin_Normal.png",
+     "orm": "Ronin_ORM.png"
+    }
+   },
+   {
+    "name": "RONIN graphite actuators",
+    "ue_name": "RONIN_graphite_actuators",
+    "color": [
+     0.02199999988079071,
+     0.041999999433755875,
+     0.04500000178813934
+    ],
+    "metallic": 0.699999988079071,
+    "roughness": 0.3499999940395355,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "RONIN aged gold trim",
+    "ue_name": "RONIN_aged_gold_trim",
+    "color": [
+     0.5,
+     0.3199999928474426,
+     0.10000000149011612
+    ],
+    "metallic": 0.800000011920929,
+    "roughness": 0.25999999046325684,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "RONIN wrist reactor emission",
+    "ue_name": "RONIN_wrist_reactor_emission",
+    "color": [
+     0.03999999910593033,
+     0.25,
+     0.4000000059604645
+    ],
+    "metallic": 0.10000000149011612,
+    "roughness": 0.30000001192092896,
+    "emissive_color": [
+     0.11999999731779099,
+     0.6499999761581421,
+     1.0
+    ],
+    "emissive_strength": 3.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Ronin04:SwordCombo[0]@24.40+16f (impact src f30)",
+    "frames": 17,
+    "fps": 24,
+    "duration": 0.6666666666666666,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 1.56,
+    "pose_check_error_deg": 0.7923,
+    "target_peak_reach_cm": 226.4,
+    "target_peak_reach_ratio": 0.375,
+    "impact": 0.2333333333333333
+   },
+   "Melee_B": {
+    "source": "Ronin04:SwordCombo[1]@40.00+20f (impact src f47)",
+    "frames": 21,
+    "fps": 24,
+    "duration": 0.8333333333333334,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.15,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 281.6,
+    "target_peak_reach_ratio": 0.35,
+    "impact": 0.2916666666666667
+   },
+   "HitChest": {
+    "source": "Ronin04:HitChest",
+    "frames": 36,
+    "fps": 24,
+    "duration": 1.4583333333333333,
+    "min_foot_z_cm": 0.04,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 139.3,
+    "target_peak_reach_ratio": 0.257
+   },
+   "HitHead": {
+    "source": "Ronin04:HitHead",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": 0.03,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 104.6,
+    "target_peak_reach_ratio": 0.237
+   },
+   "Death": {
+    "source": "Atlas09:Collapse",
+    "frames": 87,
+    "fps": 24,
+    "duration": 3.5833333333333335,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 43.21,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 164.2,
+    "target_peak_reach_ratio": 0.209
+   },
+   "Walk": {
+    "source": "Atlas09:Walk loop from f0",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 1.18,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 168.5,
+    "target_peak_reach_ratio": 0.553
+   },
+   "Run": {
+    "source": "Ronin04:Run loop from f22",
+    "frames": 26,
+    "fps": 24,
+    "duration": 1.0416666666666667,
+    "min_foot_z_cm": 0.05,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 221.6,
+    "target_peak_reach_ratio": 0.6
+   }
+  }
+ },
+ "Scorpio05": {
+  "id": "Scorpio05",
+  "glb": "scorpio-05.glb",
+  "scale": 31.764704658350723,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 63.81,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04",
+   "tail_05",
+   "tail_06",
+   "tail_07",
+   "tail_08",
+   "tail_09",
+   "tail_10",
+   "tail_11",
+   "stinger"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "clavicle_l": "spine",
+   "upperarm_l": "clavicle_l",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "clavicle_r": "spine",
+   "upperarm_r": "clavicle_r",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r",
+   "tail_01": "pelvis",
+   "tail_02": "tail_01",
+   "tail_03": "tail_02",
+   "tail_04": "tail_03",
+   "tail_05": "tail_04",
+   "tail_06": "tail_05",
+   "tail_07": "tail_06",
+   "tail_08": "tail_07",
+   "tail_09": "tail_08",
+   "tail_10": "tail_09",
+   "tail_11": "tail_10",
+   "stinger": "tail_11"
+  },
+  "verts": 48465,
+  "faces": 30445,
+  "materials": [
+   "SCORPIO blackened chitin, desert bronze \u2014 venom emission",
+   "SCORPIO graphite actuators",
+   "SCORPIO desert bronze trim",
+   "SCORPIO venom emission"
+  ],
+  "material_specs": [
+   {
+    "name": "SCORPIO blackened chitin, desert bronze \u2014 venom emission",
+    "ue_name": "SCORPIO_blackened_chitin__desert_bronze___venom_emission",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 3.5,
+    "textures": {
+     "base_color": "Scorpio_BaseColor.png",
+     "normal": "Scorpio_Normal.png",
+     "emissive": "Scorpio_Emission.png",
+     "orm": "Scorpio_ORM.png"
+    }
+   },
+   {
+    "name": "SCORPIO graphite actuators",
+    "ue_name": "SCORPIO_graphite_actuators",
+    "color": [
+     0.02500000037252903,
+     0.03799999877810478,
+     0.041999999433755875
+    ],
+    "metallic": 0.75,
+    "roughness": 0.3199999928474426,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "SCORPIO desert bronze trim",
+    "ue_name": "SCORPIO_desert_bronze_trim",
+    "color": [
+     0.44999998807907104,
+     0.30000001192092896,
+     0.11999999731779099
+    ],
+    "metallic": 0.8199999928474426,
+    "roughness": 0.2800000011920929,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "SCORPIO venom emission",
+    "ue_name": "SCORPIO_venom_emission",
+    "color": [
+     0.05000000074505806,
+     0.4000000059604645,
+     0.10000000149011612
+    ],
+    "metallic": 0.10000000149011612,
+    "roughness": 0.25,
+    "emissive_color": [
+     0.3199999928474426,
+     1.0,
+     0.44999998807907104
+    ],
+    "emissive_strength": 4.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Scorpio05:ClawSlash[0]@13.50+30f (impact src f24)",
+    "frames": 31,
+    "fps": 24,
+    "duration": 1.25,
+    "min_foot_z_cm": 0.1,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.7853,
+    "target_peak_reach_cm": 153.3,
+    "target_peak_reach_ratio": 0.333,
+    "impact": 0.4375
+   },
+   "Melee_B": {
+    "source": "Scorpio05:StingerStrike[0]@38.50+30f (impact src f49)",
+    "frames": 31,
+    "fps": 24,
+    "duration": 1.25,
+    "min_foot_z_cm": 0.1,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.7672,
+    "target_peak_reach_cm": 220.5,
+    "target_peak_reach_ratio": 0.333,
+    "impact": 0.4375
+   },
+   "Melee_C": {
+    "source": "Scorpio05:ClawSlash[1]@49.50+30f (impact src f60)",
+    "frames": 31,
+    "fps": 24,
+    "duration": 1.25,
+    "min_foot_z_cm": 0.1,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.7476,
+    "target_peak_reach_cm": 153.3,
+    "target_peak_reach_ratio": 0.367,
+    "impact": 0.4375
+   },
+   "HitChest": {
+    "source": "Atlas09:HitChest",
+    "frames": 38,
+    "fps": 24,
+    "duration": 1.5416666666666667,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 0.85,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 109.7,
+    "target_peak_reach_ratio": 0.0
+   },
+   "HitHead": {
+    "source": "Atlas09:HitHead",
+    "frames": 41,
+    "fps": 24,
+    "duration": 1.6666666666666667,
+    "min_foot_z_cm": 0.0,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0685,
+    "target_peak_reach_cm": 109.7,
+    "target_peak_reach_ratio": 0.0
+   },
+   "Death": {
+    "source": "Atlas09:Collapse",
+    "frames": 87,
+    "fps": 24,
+    "duration": 3.5833333333333335,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 60.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 114.0,
+    "target_peak_reach_ratio": 0.035
+   },
+   "Walk": {
+    "source": "Atlas09:Walk loop from f0",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 21.22,
+    "pose_check_error_deg": 0.0685,
+    "target_peak_reach_cm": 110.0,
+    "target_peak_reach_ratio": 0.105
+   },
+   "Run": {
+    "source": "Scorpio05:Run loop from f25",
+    "frames": 27,
+    "fps": 24,
+    "duration": 1.0833333333333333,
+    "min_foot_z_cm": 0.1,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 128.4,
+    "target_peak_reach_ratio": 0.231
+   }
+  }
+ },
+ "Titan06": {
+  "id": "Titan06",
+  "glb": "titan-06.glb",
+  "scale": 28.421046413801893,
+  "height_cm": 540.0,
+  "min_z_cm": 0.0,
+  "forward_check_cm": 76.98,
+  "bones": [
+   "root",
+   "pelvis",
+   "spine",
+   "head",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "thigh_r",
+   "calf_r",
+   "foot_r"
+  ],
+  "bone_parents": {
+   "root": null,
+   "pelvis": "root",
+   "spine": "pelvis",
+   "head": "spine",
+   "upperarm_l": "spine",
+   "lowerarm_l": "upperarm_l",
+   "hand_l": "lowerarm_l",
+   "upperarm_r": "spine",
+   "lowerarm_r": "upperarm_r",
+   "hand_r": "lowerarm_r",
+   "thigh_l": "pelvis",
+   "calf_l": "thigh_l",
+   "foot_l": "calf_l",
+   "thigh_r": "pelvis",
+   "calf_r": "thigh_r",
+   "foot_r": "calf_r"
+  },
+  "verts": 39066,
+  "faces": 27579,
+  "materials": [
+   "TITAN royal blue lacquer, crimson chest and gold",
+   "TITAN graphite actuators",
+   "TITAN aged gold trim",
+   "TITAN reactor emission",
+   "TITAN chest lens emission"
+  ],
+  "material_specs": [
+   {
+    "name": "TITAN royal blue lacquer, crimson chest and gold",
+    "ue_name": "TITAN_royal_blue_lacquer__crimson_chest_and_gold",
+    "color": [
+     0.800000011920929,
+     0.800000011920929,
+     0.800000011920929
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {
+     "base_color": "Titan_BaseColor.png",
+     "normal": "Titan_Normal.png",
+     "orm": "Titan_ORM.png"
+    }
+   },
+   {
+    "name": "TITAN graphite actuators",
+    "ue_name": "TITAN_graphite_actuators",
+    "color": [
+     0.019999999552965164,
+     0.029999999329447746,
+     0.03999999910593033
+    ],
+    "metallic": 0.7799999713897705,
+    "roughness": 0.3400000035762787,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "TITAN aged gold trim",
+    "ue_name": "TITAN_aged_gold_trim",
+    "color": [
+     0.045,
+     0.048,
+     0.055
+    ],
+    "metallic": 0.9,
+    "roughness": 0.45,
+    "emissive_color": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emissive_strength": 0.0,
+    "textures": {}
+   },
+   {
+    "name": "TITAN reactor emission",
+    "ue_name": "TITAN_reactor_emission",
+    "color": [
+     0.3499999940395355,
+     0.2800000011920929,
+     0.019999999552965164
+    ],
+    "metallic": 0.10000000149011612,
+    "roughness": 0.30000001192092896,
+    "emissive_color": [
+     1.0,
+     0.22,
+     0.01
+    ],
+    "emissive_strength": 5.0,
+    "textures": {}
+   },
+   {
+    "name": "TITAN chest lens emission",
+    "ue_name": "TITAN_chest_lens_emission",
+    "color": [
+     0.3499999940395355,
+     0.2800000011920929,
+     0.019999999552965164
+    ],
+    "metallic": 0.10000000149011612,
+    "roughness": 0.30000001192092896,
+    "emissive_color": [
+     1.0,
+     0.22,
+     0.01
+    ],
+    "emissive_strength": 6.0,
+    "textures": {}
+   }
+  ],
+  "roles": {
+   "Melee_A": {
+    "source": "Titan06:RocketPunch[0]@23.50+30f (impact src f34)",
+    "frames": 31,
+    "fps": 24,
+    "duration": 1.25,
+    "min_foot_z_cm": 0.09,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.6944,
+    "target_peak_reach_cm": 420.6,
+    "target_peak_reach_ratio": 0.367,
+    "impact": 0.4375
+   },
+   "HitChest": {
+    "source": "Atlas09:HitChest",
+    "frames": 38,
+    "fps": 24,
+    "duration": 1.5416666666666667,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 1.79,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 262.2,
+    "target_peak_reach_ratio": 0.27
+   },
+   "HitHead": {
+    "source": "Atlas09:HitHead",
+    "frames": 41,
+    "fps": 24,
+    "duration": 1.6666666666666667,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 1.89,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 251.8,
+    "target_peak_reach_ratio": 0.225
+   },
+   "Death": {
+    "source": "Atlas09:Collapse",
+    "frames": 87,
+    "fps": 24,
+    "duration": 3.5833333333333335,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 35.8,
+    "pose_check_error_deg": 0.0969,
+    "target_peak_reach_cm": 339.3,
+    "target_peak_reach_ratio": 0.174
+   },
+   "Walk": {
+    "source": "Atlas09:Walk loop from f0",
+    "frames": 39,
+    "fps": 24,
+    "duration": 1.5833333333333333,
+    "min_foot_z_cm": -0.0,
+    "ground_lift_cm": 7.26,
+    "pose_check_error_deg": 0.0885,
+    "target_peak_reach_cm": 289.6,
+    "target_peak_reach_ratio": 0.053
+   },
+   "Run": {
+    "source": "Titan06:Run loop from f27",
+    "frames": 29,
+    "fps": 24,
+    "duration": 1.1666666666666667,
+    "min_foot_z_cm": 0.05,
+    "ground_lift_cm": 0.0,
+    "pose_check_error_deg": 0.0791,
+    "target_peak_reach_cm": 375.7,
+    "target_peak_reach_ratio": 0.036
+   }
+  }
+ }
+}

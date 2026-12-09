@@ -1,0 +1,413 @@
+[
+  {
+    "id": "Atlas09",
+    "mesh": "/Game/Mechs/Atlas09/SK_Atlas09.SK_Atlas09",
+    "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+    "materials": [
+      "Armor_Reactor_Emission",
+      "Joint housings \u2014 blackened steel",
+      "Actuator collars \u2014 worn bronze",
+      "Cannon reactor emission"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbde647e340) {x: 0.528404, y: 4.882812, z: 270.000000}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbde647e358) {x: 92.994148, y: 224.158722, z: 270.000000}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Melee_A.A_Atlas09_Melee_A",
+        "length_s": 0.7083,
+        "expected_s": 0.708333,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 305.5
+      },
+      "Melee_B": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Melee_B.A_Atlas09_Melee_B",
+        "length_s": 1.1667,
+        "expected_s": 1.166667,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 316.4
+      },
+      "Melee_C": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Melee_C.A_Atlas09_Melee_C",
+        "length_s": 0.5833,
+        "expected_s": 0.583333,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 374.9
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_HitChest.A_Atlas09_HitChest",
+        "length_s": 1.5417,
+        "expected_s": 1.541667,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 67.0
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_HitHead.A_Atlas09_HitHead",
+        "length_s": 1.6667,
+        "expected_s": 1.666667,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 74.8
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Death.A_Atlas09_Death",
+        "length_s": 3.5833,
+        "expected_s": 3.583333,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": -262.2
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Walk.A_Atlas09_Walk",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 137.7
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Atlas09/Anims/A_Atlas09_Run.A_Atlas09_Run",
+        "length_s": 1.125,
+        "expected_s": 1.125,
+        "skeleton": "/Game/Mechs/Atlas09/SK_Atlas09_Skeleton.SK_Atlas09_Skeleton",
+        "impact_forward_reach_cm": 263.0
+      }
+    }
+  },
+  {
+    "id": "Aether02",
+    "mesh": "/Game/Mechs/Aether02/SK_Aether02.SK_Aether02",
+    "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+    "materials": [
+      "AETHER white steel \u2014 reactor emission",
+      "AETHER opaque smoked glass \u2014 reactor emission",
+      "AETHER graphite actuators",
+      "AETHER brushed white steel",
+      "AETHER wrist reactor emission"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbe177dcf80) {x: -0.000002, y: 2.136845, z: 270.000031}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbe177dcf98) {x: 52.290731, y: 126.261333, z: 270.000031}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Melee_A.A_Aether02_Melee_A",
+        "length_s": 0.5833,
+        "expected_s": 0.583333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 201.6
+      },
+      "Melee_B": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Melee_B.A_Aether02_Melee_B",
+        "length_s": 0.5833,
+        "expected_s": 0.583333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 213.4
+      },
+      "Melee_C": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Melee_C.A_Aether02_Melee_C",
+        "length_s": 0.5833,
+        "expected_s": 0.583333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 273.4
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_HitChest.A_Aether02_HitChest",
+        "length_s": 1.4583,
+        "expected_s": 1.458333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 28.8
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_HitHead.A_Aether02_HitHead",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 30.7
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Death.A_Aether02_Death",
+        "length_s": 3.0,
+        "expected_s": 3.0,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": -198.7
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Walk.A_Aether02_Walk",
+        "length_s": 1.3333,
+        "expected_s": 1.333333,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 91.6
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Aether02/Anims/A_Aether02_Run.A_Aether02_Run",
+        "length_s": 0.9167,
+        "expected_s": 0.916667,
+        "skeleton": "/Game/Mechs/Aether02/SK_Aether02_Skeleton.SK_Aether02_Skeleton",
+        "impact_forward_reach_cm": 156.7
+      }
+    }
+  },
+  {
+    "id": "Seraph03",
+    "mesh": "/Game/Mechs/Seraph03/SK_Seraph03.SK_Seraph03",
+    "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+    "materials": [
+      "SERAPH titanium and silver \u2014 amber emission",
+      "SERAPH graphite actuators"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbe177d6880) {x: -0.000023, y: 0.000015, z: 270.000000}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbe177d6898) {x: 97.048210, y: 275.963913, z: 270.000000}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Melee_A.A_Seraph03_Melee_A",
+        "length_s": 0.7083,
+        "expected_s": 0.708333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 169.1
+      },
+      "Melee_B": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Melee_B.A_Seraph03_Melee_B",
+        "length_s": 1.1667,
+        "expected_s": 1.166667,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 177.7
+      },
+      "Melee_C": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Melee_C.A_Seraph03_Melee_C",
+        "length_s": 0.5833,
+        "expected_s": 0.583333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 221.9
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_HitChest.A_Seraph03_HitChest",
+        "length_s": 1.4583,
+        "expected_s": 1.458333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 40.4
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_HitHead.A_Seraph03_HitHead",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 41.7
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Death.A_Seraph03_Death",
+        "length_s": 3.5833,
+        "expected_s": 3.583333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": -154.7
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Walk.A_Seraph03_Walk",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 87.7
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Seraph03/Anims/A_Seraph03_Run.A_Seraph03_Run",
+        "length_s": 1.125,
+        "expected_s": 1.125,
+        "skeleton": "/Game/Mechs/Seraph03/SK_Seraph03_Skeleton.SK_Seraph03_Skeleton",
+        "impact_forward_reach_cm": 136.3
+      }
+    }
+  },
+  {
+    "id": "Ronin04",
+    "mesh": "/Game/Mechs/Ronin04/SK_Ronin04.SK_Ronin04",
+    "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+    "materials": [
+      "RONIN crimson lacquer_ aged gold and steel",
+      "RONIN graphite actuators",
+      "RONIN aged gold trim",
+      "RONIN wrist reactor emission"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbe148a6680) {x: 65.518990, y: 36.664459, z: 270.000000}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbe148a6698) {x: 134.399986, y: 182.061295, z: 270.000000}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_Melee_A.A_Ronin04_Melee_A",
+        "length_s": 0.6667,
+        "expected_s": 0.666667,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 251.4
+      },
+      "Melee_B": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_Melee_B.A_Ronin04_Melee_B",
+        "length_s": 0.8333,
+        "expected_s": 0.833333,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 238.6
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_HitChest.A_Ronin04_HitChest",
+        "length_s": 1.4583,
+        "expected_s": 1.458333,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 52.8
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_HitHead.A_Ronin04_HitHead",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 55.7
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_Death.A_Ronin04_Death",
+        "length_s": 3.5833,
+        "expected_s": 3.583333,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": -183.5
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_Walk.A_Ronin04_Walk",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 94.0
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Ronin04/Anims/A_Ronin04_Run.A_Ronin04_Run",
+        "length_s": 1.0417,
+        "expected_s": 1.041667,
+        "skeleton": "/Game/Mechs/Ronin04/SK_Ronin04_Skeleton.SK_Ronin04_Skeleton",
+        "impact_forward_reach_cm": 153.7
+      }
+    }
+  },
+  {
+    "id": "Scorpio05",
+    "mesh": "/Game/Mechs/Scorpio05/SK_Scorpio05.SK_Scorpio05",
+    "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+    "materials": [
+      "SCORPIO blackened chitin_ desert bronze \u2014 venom emission",
+      "SCORPIO graphite actuators",
+      "SCORPIO desert bronze trim",
+      "SCORPIO venom emission"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbe148a8ac0) {x: 0.000023, y: -0.528381, z: 269.999969}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbe148a8ad8) {x: 235.127281, y: 268.414825, z: 269.999969}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Melee_A.A_Scorpio05_Melee_A",
+        "length_s": 1.25,
+        "expected_s": 1.25,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 117.3
+      },
+      "Melee_B": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Melee_B.A_Scorpio05_Melee_B",
+        "length_s": 1.25,
+        "expected_s": 1.25,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 175.8
+      },
+      "Melee_C": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Melee_C.A_Scorpio05_Melee_C",
+        "length_s": 1.25,
+        "expected_s": 1.25,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 116.0
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_HitChest.A_Scorpio05_HitChest",
+        "length_s": 1.5417,
+        "expected_s": 1.541667,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 40.3
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_HitHead.A_Scorpio05_HitHead",
+        "length_s": 1.6667,
+        "expected_s": 1.666667,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 43.6
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Death.A_Scorpio05_Death",
+        "length_s": 3.5833,
+        "expected_s": 3.583333,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": -131.5
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Walk.A_Scorpio05_Walk",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 63.3
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Scorpio05/Anims/A_Scorpio05_Run.A_Scorpio05_Run",
+        "length_s": 1.0833,
+        "expected_s": 1.083333,
+        "skeleton": "/Game/Mechs/Scorpio05/SK_Scorpio05_Skeleton.SK_Scorpio05_Skeleton",
+        "impact_forward_reach_cm": 90.6
+      }
+    }
+  },
+  {
+    "id": "Titan06",
+    "mesh": "/Game/Mechs/Titan06/SK_Titan06.SK_Titan06",
+    "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+    "materials": [
+      "TITAN royal blue lacquer_ crimson chest and gold",
+      "TITAN graphite actuators",
+      "TITAN aged gold trim",
+      "TITAN reactor emission",
+      "TITAN chest lens emission"
+    ],
+    "bounds_origin": "<Struct 'Vector' (0xbbe1e273a00) {x: -0.000011, y: 0.000000, z: 270.000000}>",
+    "bounds_extent": "<Struct 'Vector' (0xbbe1e273a18) {x: 88.666645, y: 340.666595, z: 270.000000}>",
+    "height_cm": 540.0,
+    "anims": {
+      "Melee_A": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_Melee_A.A_Titan06_Melee_A",
+        "length_s": 1.25,
+        "expected_s": 1.25,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": 299.5
+      },
+      "HitChest": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_HitChest.A_Titan06_HitChest",
+        "length_s": 1.5417,
+        "expected_s": 1.541667,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": 96.6
+      },
+      "HitHead": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_HitHead.A_Titan06_HitHead",
+        "length_s": 1.6667,
+        "expected_s": 1.666667,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": 108.2
+      },
+      "Death": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_Death.A_Titan06_Death",
+        "length_s": 3.5833,
+        "expected_s": 3.583333,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": -304.6
+      },
+      "Walk": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_Walk.A_Titan06_Walk",
+        "length_s": 1.5833,
+        "expected_s": 1.583333,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": 158.6
+      },
+      "Run": {
+        "asset": "/Game/Mechs/Titan06/Anims/A_Titan06_Run.A_Titan06_Run",
+        "length_s": 1.1667,
+        "expected_s": 1.166667,
+        "skeleton": "/Game/Mechs/Titan06/SK_Titan06_Skeleton.SK_Titan06_Skeleton",
+        "impact_forward_reach_cm": 278.1
+      }
+    }
+  }
+]

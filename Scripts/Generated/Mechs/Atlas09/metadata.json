@@ -1,0 +1,228 @@
+{
+ "id": "Atlas09",
+ "glb": "atlas-09.glb",
+ "scale": 29.999993385491297,
+ "height_cm": 540.0,
+ "min_z_cm": 0.0,
+ "forward_check_cm": 134.07,
+ "bones": [
+  "root",
+  "pelvis",
+  "spine",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r"
+ ],
+ "bone_parents": {
+  "root": null,
+  "pelvis": "root",
+  "spine": "pelvis",
+  "head": "spine",
+  "clavicle_l": "spine",
+  "upperarm_l": "clavicle_l",
+  "lowerarm_l": "upperarm_l",
+  "hand_l": "lowerarm_l",
+  "clavicle_r": "spine",
+  "upperarm_r": "clavicle_r",
+  "lowerarm_r": "upperarm_r",
+  "hand_r": "lowerarm_r",
+  "thigh_l": "pelvis",
+  "calf_l": "thigh_l",
+  "foot_l": "calf_l",
+  "thigh_r": "pelvis",
+  "calf_r": "thigh_r",
+  "foot_r": "calf_r"
+ },
+ "verts": 42148,
+ "faces": 26519,
+ "materials": [
+  "Armor_Reactor_Emission",
+  "Joint housings \u2014 blackened steel",
+  "Actuator collars \u2014 worn bronze",
+  "Cannon reactor emission"
+ ],
+ "material_specs": [
+  {
+   "name": "Armor_Reactor_Emission",
+   "ue_name": "Armor_Reactor_Emission",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 4.5,
+   "textures": {
+    "base_color": "Atlas_BaseColor.png",
+    "normal": "Atlas_Normal.png",
+    "emissive": "Atlas_Emission.png",
+    "orm": "Atlas_ORM.png"
+   }
+  },
+  {
+   "name": "Joint housings \u2014 blackened steel",
+   "ue_name": "Joint_housings___blackened_steel",
+   "color": [
+    0.02500000037252903,
+    0.03500000014901161,
+    0.03999999910593033
+   ],
+   "metallic": 0.8500000238418579,
+   "roughness": 0.41999998688697815,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "Actuator collars \u2014 worn bronze",
+   "ue_name": "Actuator_collars___worn_bronze",
+   "color": [
+    0.18000000715255737,
+    0.14000000059604645,
+    0.06499999761581421
+   ],
+   "metallic": 0.800000011920929,
+   "roughness": 0.5,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "Cannon reactor emission",
+   "ue_name": "Cannon_reactor_emission",
+   "color": [
+    0.02500000037252903,
+    0.30000001192092896,
+    0.36000001430511475
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5,
+   "emissive_color": [
+    0.11999999731779099,
+    0.800000011920929,
+    1.0
+   ],
+   "emissive_strength": 4.0,
+   "textures": {}
+  }
+ ],
+ "roles": {
+  "Melee_A": {
+   "source": "Atlas09:PunchCombo[0]@0.05+17f (impact src f6)",
+   "frames": 18,
+   "fps": 24,
+   "duration": 0.7083333333333334,
+   "min_foot_z_cm": 0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.3449,
+   "target_peak_reach_cm": 415.7,
+   "target_peak_reach_ratio": 0.353,
+   "impact": 0.24791666666666665
+  },
+  "Melee_B": {
+   "source": "Atlas09:PunchCombo[1]@28.20+28f (impact src f38)",
+   "frames": 29,
+   "fps": 24,
+   "duration": 1.1666666666666667,
+   "min_foot_z_cm": -0.03,
+   "ground_lift_cm": 0.08,
+   "pose_check_error_deg": 0.638,
+   "target_peak_reach_cm": 431.7,
+   "target_peak_reach_ratio": 0.357,
+   "impact": 0.40833333333333327
+  },
+  "Melee_C": {
+   "source": "Atlas09:PunchCombo[2]@67.10+14f (impact src f72)",
+   "frames": 15,
+   "fps": 24,
+   "duration": 0.5833333333333334,
+   "min_foot_z_cm": 0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.4797,
+   "target_peak_reach_cm": 490.6,
+   "target_peak_reach_ratio": 0.357,
+   "impact": 0.20416666666666664
+  },
+  "HitChest": {
+   "source": "Atlas09:HitChest",
+   "frames": 38,
+   "fps": 24,
+   "duration": 1.5416666666666667,
+   "min_foot_z_cm": 0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0685,
+   "target_peak_reach_cm": 218.4,
+   "target_peak_reach_ratio": 0.243
+  },
+  "HitHead": {
+   "source": "Atlas09:HitHead",
+   "frames": 41,
+   "fps": 24,
+   "duration": 1.6666666666666667,
+   "min_foot_z_cm": 0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0685,
+   "target_peak_reach_cm": 173.3,
+   "target_peak_reach_ratio": 0.225
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "frames": 87,
+   "fps": 24,
+   "duration": 3.5833333333333335,
+   "min_foot_z_cm": -0.03,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 246.2,
+   "target_peak_reach_ratio": 0.058
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "frames": 39,
+   "fps": 24,
+   "duration": 1.5833333333333333,
+   "min_foot_z_cm": 0.07,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0685,
+   "target_peak_reach_cm": 249.1,
+   "target_peak_reach_ratio": 0.053
+  },
+  "Run": {
+   "source": "Atlas09:Run loop from f26",
+   "frames": 28,
+   "fps": 24,
+   "duration": 1.125,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 0.07,
+   "pose_check_error_deg": 0.056,
+   "target_peak_reach_cm": 353.9,
+   "target_peak_reach_ratio": 0.037
+  }
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "Aether02",
+ "glb": "aether-02.glb",
+ "scale": 38.55781365399113,
+ "height_cm": 540.0,
+ "min_z_cm": 0.0,
+ "forward_check_cm": 122.44,
+ "bones": [
+  "root",
+  "pelvis",
+  "spine",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r"
+ ],
+ "bone_parents": {
+  "root": null,
+  "pelvis": "root",
+  "spine": "pelvis",
+  "head": "spine",
+  "clavicle_l": "spine",
+  "upperarm_l": "clavicle_l",
+  "lowerarm_l": "upperarm_l",
+  "hand_l": "lowerarm_l",
+  "clavicle_r": "spine",
+  "upperarm_r": "clavicle_r",
+  "lowerarm_r": "upperarm_r",
+  "hand_r": "lowerarm_r",
+  "thigh_l": "pelvis",
+  "calf_l": "thigh_l",
+  "foot_l": "calf_l",
+  "thigh_r": "pelvis",
+  "calf_r": "thigh_r",
+  "foot_r": "calf_r"
+ },
+ "verts": 33655,
+ "faces": 24310,
+ "materials": [
+  "AETHER white steel \u2014 reactor emission",
+  "AETHER opaque smoked glass \u2014 reactor emission",
+  "AETHER graphite actuators",
+  "AETHER brushed white steel",
+  "AETHER wrist reactor emission"
+ ],
+ "material_specs": [
+  {
+   "name": "AETHER white steel \u2014 reactor emission",
+   "ue_name": "AETHER_white_steel___reactor_emission",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 2.200000047683716,
+   "textures": {
+    "base_color": "Aether_BaseColor.png",
+    "normal": "Aether_Normal.png",
+    "emissive": "Aether_Emission.png",
+    "orm": "Aether_ORM.png"
+   }
+  },
+  {
+   "name": "AETHER opaque smoked glass \u2014 reactor emission",
+   "ue_name": "AETHER_opaque_smoked_glass___reactor_emission",
+   "color": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "roughness": 0.3199999928474426,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 2.200000047683716,
+   "textures": {
+    "base_color": "Aether_BaseColor.png",
+    "normal": "Aether_Normal.png",
+    "emissive": "Aether_Emission.png"
+   }
+  },
+  {
+   "name": "AETHER graphite actuators",
+   "ue_name": "AETHER_graphite_actuators",
+   "color": [
+    0.02199999988079071,
+    0.03200000151991844,
+    0.04500000178813934
+   ],
+   "metallic": 0.699999988079071,
+   "roughness": 0.3499999940395355,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "AETHER brushed white steel",
+   "ue_name": "AETHER_brushed_white_steel",
+   "color": [
+    0.699999988079071,
+    0.7699999809265137,
+    0.8299999833106995
+   ],
+   "metallic": 0.800000011920929,
+   "roughness": 0.25999999046325684,
+   "emissive_color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissive_strength": 0.0,
+   "textures": {}
+  },
+  {
+   "name": "AETHER wrist reactor emission",
+   "ue_name": "AETHER_wrist_reactor_emission",
+   "color": [
+    0.029999999329447746,
+    0.25,
+    0.4000000059604645
+   ],
+   "metallic": 0.10000000149011612,
+   "roughness": 0.30000001192092896,
+   "emissive_color": [
+    0.11999999731779099,
+    0.6499999761581421,
+    1.0
+   ],
+   "emissive_strength": 3.0,
+   "textures": {}
+  }
+ ],
+ "roles": {
+  "Melee_A": {
+   "source": "Aether02:PunchCombo[0]@0.10+14f (impact src f5)",
+   "frames": 15,
+   "fps": 24,
+   "duration": 0.5833333333333334,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.4781,
+   "target_peak_reach_cm": 280.3,
+   "target_peak_reach_ratio": 0.357,
+   "impact": 0.20416666666666664
+  },
+  "Melee_B": {
+   "source": "Aether02:PunchCombo[1]@27.10+14f (impact src f32)",
+   "frames": 15,
+   "fps": 24,
+   "duration": 0.5833333333333334,
+   "min_foot_z_cm": 0.01,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.4829,
+   "target_peak_reach_cm": 292.8,
+   "target_peak_reach_ratio": 0.357,
+   "impact": 0.20416666666666664
+  },
+  "Melee_C": {
+   "source": "Aether02:PunchCombo[2]@55.10+14f (impact src f60)",
+   "frames": 15,
+   "fps": 24,
+   "duration": 0.5833333333333334,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.4781,
+   "target_peak_reach_cm": 350.0,
+   "target_peak_reach_ratio": 0.357,
+   "impact": 0.20416666666666664
+  },
+  "HitChest": {
+   "source": "Aether02:HitChest",
+   "frames": 36,
+   "fps": 24,
+   "duration": 1.4583333333333333,
+   "min_foot_z_cm": 0.05,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 145.3,
+   "target_peak_reach_ratio": 0.229
+  },
+  "HitHead": {
+   "source": "Aether02:HitHead",
+   "frames": 39,
+   "fps": 24,
+   "duration": 1.5833333333333333,
+   "min_foot_z_cm": 0.04,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 108.5,
+   "target_peak_reach_ratio": 0.237
+  },
+  "Death": {
+   "source": "Aether02:Collapse",
+   "frames": 73,
+   "fps": 24,
+   "duration": 3.0,
+   "min_foot_z_cm": -0.0,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0885,
+   "target_peak_reach_cm": 157.6,
+   "target_peak_reach_ratio": 0.222
+  },
+  "Walk": {
+   "source": "Aether02:Walk loop from f0",
+   "frames": 33,
+   "fps": 24,
+   "duration": 1.3333333333333333,
+   "min_foot_z_cm": 0.08,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0791,
+   "target_peak_reach_cm": 169.1,
+   "target_peak_reach_ratio": 0.062
+  },
+  "Run": {
+   "source": "Aether02:Run loop from f20",
+   "frames": 23,
+   "fps": 24,
+   "duration": 0.9166666666666666,
+   "min_foot_z_cm": 0.29,
+   "ground_lift_cm": 0.0,
+   "pose_check_error_deg": 0.0885,
+   "target_peak_reach_cm": 227.2,
+   "target_peak_reach_ratio": 0.091
+  }
+ }
+}

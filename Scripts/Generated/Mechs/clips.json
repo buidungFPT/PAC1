@@ -1,0 +1,251 @@
+{
+ "Atlas09": {
+  "Melee_A": {
+   "source": "Atlas09:PunchCombo[0]@0.05+17f (impact src f6)",
+   "duration": 0.708333,
+   "impact": 0.247917
+  },
+  "Melee_B": {
+   "source": "Atlas09:PunchCombo[1]@28.20+28f (impact src f38)",
+   "duration": 1.166667,
+   "impact": 0.408333
+  },
+  "Melee_C": {
+   "source": "Atlas09:PunchCombo[2]@67.10+14f (impact src f72)",
+   "duration": 0.583333,
+   "impact": 0.204167
+  },
+  "HitChest": {
+   "source": "Atlas09:HitChest",
+   "duration": 1.541667,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Atlas09:HitHead",
+   "duration": 1.666667,
+   "impact": null
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "duration": 3.583333,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "duration": 1.583333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Atlas09:Run loop from f26",
+   "duration": 1.125,
+   "impact": null,
+   "loop": true
+  }
+ },
+ "Aether02": {
+  "Melee_A": {
+   "source": "Aether02:PunchCombo[0]@0.10+14f (impact src f5)",
+   "duration": 0.583333,
+   "impact": 0.204167
+  },
+  "Melee_B": {
+   "source": "Aether02:PunchCombo[1]@27.10+14f (impact src f32)",
+   "duration": 0.583333,
+   "impact": 0.204167
+  },
+  "Melee_C": {
+   "source": "Aether02:PunchCombo[2]@55.10+14f (impact src f60)",
+   "duration": 0.583333,
+   "impact": 0.204167
+  },
+  "HitChest": {
+   "source": "Aether02:HitChest",
+   "duration": 1.458333,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Aether02:HitHead",
+   "duration": 1.583333,
+   "impact": null
+  },
+  "Death": {
+   "source": "Aether02:Collapse",
+   "duration": 3.0,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Aether02:Walk loop from f0",
+   "duration": 1.333333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Aether02:Run loop from f20",
+   "duration": 0.916667,
+   "impact": null,
+   "loop": true
+  }
+ },
+ "Seraph03": {
+  "Melee_A": {
+   "source": "Atlas09:PunchCombo[0]@0.05+17f (impact src f6)",
+   "duration": 0.708333,
+   "impact": 0.247917
+  },
+  "Melee_B": {
+   "source": "Atlas09:PunchCombo[1]@28.20+28f (impact src f38)",
+   "duration": 1.166667,
+   "impact": 0.408333
+  },
+  "Melee_C": {
+   "source": "Atlas09:PunchCombo[2]@67.10+14f (impact src f72)",
+   "duration": 0.583333,
+   "impact": 0.204167
+  },
+  "HitChest": {
+   "source": "Seraph03:HitChest",
+   "duration": 1.458333,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Seraph03:HitHead",
+   "duration": 1.583333,
+   "impact": null
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "duration": 3.583333,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "duration": 1.583333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Seraph03:Run loop from f26",
+   "duration": 1.125,
+   "impact": null,
+   "loop": true
+  }
+ },
+ "Ronin04": {
+  "Melee_A": {
+   "source": "Ronin04:SwordCombo[0]@24.40+16f (impact src f30)",
+   "duration": 0.666667,
+   "impact": 0.233333
+  },
+  "Melee_B": {
+   "source": "Ronin04:SwordCombo[1]@40.00+20f (impact src f47)",
+   "duration": 0.833333,
+   "impact": 0.291667
+  },
+  "HitChest": {
+   "source": "Ronin04:HitChest",
+   "duration": 1.458333,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Ronin04:HitHead",
+   "duration": 1.583333,
+   "impact": null
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "duration": 3.583333,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "duration": 1.583333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Ronin04:Run loop from f22",
+   "duration": 1.041667,
+   "impact": null,
+   "loop": true
+  }
+ },
+ "Scorpio05": {
+  "Melee_A": {
+   "source": "Scorpio05:ClawSlash[0]@13.50+30f (impact src f24)",
+   "duration": 1.25,
+   "impact": 0.4375
+  },
+  "Melee_B": {
+   "source": "Scorpio05:StingerStrike[0]@38.50+30f (impact src f49)",
+   "duration": 1.25,
+   "impact": 0.4375
+  },
+  "Melee_C": {
+   "source": "Scorpio05:ClawSlash[1]@49.50+30f (impact src f60)",
+   "duration": 1.25,
+   "impact": 0.4375
+  },
+  "HitChest": {
+   "source": "Atlas09:HitChest",
+   "duration": 1.541667,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Atlas09:HitHead",
+   "duration": 1.666667,
+   "impact": null
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "duration": 3.583333,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "duration": 1.583333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Scorpio05:Run loop from f25",
+   "duration": 1.083333,
+   "impact": null,
+   "loop": true
+  }
+ },
+ "Titan06": {
+  "Melee_A": {
+   "source": "Titan06:RocketPunch[0]@23.50+30f (impact src f34)",
+   "duration": 1.25,
+   "impact": 0.4375
+  },
+  "HitChest": {
+   "source": "Atlas09:HitChest",
+   "duration": 1.541667,
+   "impact": null
+  },
+  "HitHead": {
+   "source": "Atlas09:HitHead",
+   "duration": 1.666667,
+   "impact": null
+  },
+  "Death": {
+   "source": "Atlas09:Collapse",
+   "duration": 3.583333,
+   "impact": null
+  },
+  "Walk": {
+   "source": "Atlas09:Walk loop from f0",
+   "duration": 1.583333,
+   "impact": null,
+   "loop": true
+  },
+  "Run": {
+   "source": "Titan06:Run loop from f27",
+   "duration": 1.166667,
+   "impact": null,
+   "loop": true
+  }
+ }
+}
